@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripcion-cursos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="pagina-interior">
+
+    <div class="container-cabecera">
+        <header>
+            <a href="index.html" class="marca-cabecera">
+                <img src="img/isologo-taller.png" alt="Logo el taller" class="isologo-mini">
+                <span class="titulo-mini">el taller</span>
+            </a>
+
+            <nav class="menu-principal">
+                <a href="ceramica.html">CERÁMICA</a>
+                <a href="cursos.html">CURSOS</a>
+                <a href="inscripcion.html" class="activo">INSCRIPCIÓN</a>
+            </nav>
+        </header>    
+    </div>
+
+    <main class="contenido-articulo">
+        <h1>Inscripción a los cursos</h1>
+        <p class="nota-obligatorio">Los campos señalados con * son obligatorios</p>
+        <form action="#" method="post" class="formulario-inscripcion">
+            <fieldset>
+                <legend>Detalles de la inscripción</legend>
+
+                <div class="grid-dos-columnas">
+                    <div class="campo-form">
+                        <label for="nombre">Nombre *</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="apellidos">Apellidos *</label>
+                        <input type="text" id="apellidos" name="apellidos" required>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="email">Correo electrónico *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="telefono">Teléfono *</label>
+                        <input type="tel" id="telefono" name="telefono" required>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="fecha-nacimiento">Fecha de nacimiento *</label>
+                        <input type="date" id="fecha-nacimiento" name="fecha-nacimiento" required>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="curso">Curso *</label>
+                        <select id="curso" name="curso" required>
+                            <option value="" disabled selected>Selecciona el curso</option>
+                            <option value="torno">Torno</option>
+                            <option value="ceramica">Cerámica</option>
+                            <option value="modelado">Modelado</option>
+                            <option value="esmaltes">Esmaltes</option>
+                            <option value="joyeria">Joyería cerámica</option>
+                        </select>
+                    </div>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Otras informaciones</legend>
+
+                <fieldset class="fieldset-anidado">
+                    <legend>¿Has hecho otros cursos con nosotros? *</legend>
+                    <div class="opciones-radio">
+                        <label><input type="radio" name="otros-cursos" value="si" required> Sí</label>
+                        <label><input type="radio" name="otros-cursos" value="no"> No</label>
+                    </div>
+                </fieldset>
+
+                <div class="campo-form">
+                    <label for="comentarios">¿Quieres comentar o preguntar algo?</label>
+                    <textarea id="comentarios" name="comentarios" rows="6"></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Elige un método de pago *</legend>
+
+                <div class="opciones-radio">
+                    <label><input type="radio" name="metodo-pago" value="transferencia" required> Transferencia</label>
+                    <label><input type="radio" name="metodo-pago" value="tarjeta"> Tarjeta de débito / crédito</label>
+                    <label><input type="radio" name="metodo-pago" value="efectivo"> En efectivo</label>
+                </div>
+            </fieldset>
+
+            <p class="texto-legal-form">
+                INFORMACIÓN SOBRE PROTECCIÓN DE DATOS DE <strong>EL TALLER.</strong> <strong>Finalidades:</strong> recogida de datos para la inscripción como socio del interesado. <strong>Legitimación:</strong> Consentimiento del interesado. <strong>Destinatarios:</strong> No están previstas cesiones de datos a terceros, excepto obligación legal. <strong>Derechos:</strong> Puede retirar su consentimiento en cualquier momento, así como acceder, rectificar, suprimir sus datos y otros derechos dirigiéndose a <a href="mailto:info@eltaller.es">info@eltaller.es</a>. <strong>Información Adicional:</strong> Puede ampliar la información en el enlace de <a href="#">Aviso Legal</a> y <a href="#">Política de privacidad</a>.
+            </p>
+
+            <div class="campo-checkbox">
+                <label>
+                    <input type="checkbox" name="privacidad" required>
+                    He leído y acepto la <a href="#">política de privacidad</a> *
+                </label>
+            </div>
+
+            <button type="submit" class="btn-enviar">Inscríbeme</button>
+        </form>
+    </main>
+    
+    <footer class="pag-int">
+        <nav class="menu-legal">
+            <a href="#">Aviso legal</a>
+            <a href="#">Política de privacidad</a>
+            <a href="#">Política de cookies</a>
+        </nav>
+        <div class="creditos">
+            <p>2026 &copy; Josefina Jiménez Gil</p>
+        </div>
+    </footer>
+</body>
+</html>
